@@ -14,7 +14,8 @@ Performance: Achieved 99.56% accuracy on the test set
 
 Interpretability: Grad-CAM visualizations for tumor localization
 
-⚙️ Requirements
+⚙️ Requirements:
+
 Python >= 3.8  
 TensorFlow >= 2.9  
 scikit-learn  
